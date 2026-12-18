@@ -1,4 +1,27 @@
-# 🧠 Job Market Intelligence Engine
+<!-- header:start -->
+<div align="center">
+
+<img src=".github/assets/banner.png" alt="Job postings, collected and cleaned daily A Python pipeline that scrapes job listings, normalises them into PostgreSQL and serves a dashboard." width="100%">
+
+<br>
+
+![language: Python](https://img.shields.io/badge/language-Python-1b1b1f?style=flat-square)
+![database: PostgreSQL](https://img.shields.io/badge/database-PostgreSQL-1b1b1f?style=flat-square)
+![API: FastAPI](https://img.shields.io/badge/API-FastAPI-1b1b1f?style=flat-square)
+![dashboard: Streamlit](https://img.shields.io/badge/dashboard-Streamlit-1b1b1f?style=flat-square)
+[![license: MIT](https://img.shields.io/badge/license-MIT-1b1b1f?style=flat-square)](LICENSE)
+
+**[Project structure](#project-structure)** · **[Setup](#setup)** · **[What gets scraped](#what-gets-scraped-per-run)** · **[Database schema](#database-schema)**
+
+</div>
+<!-- header:end -->
+
+## What this is
+
+This project collects data and AI job adverts from job boards on a schedule, tidies them up, and stores them in a database. Messy details are made comparable: pay is converted to a yearly figure, seniority and remote status are worked out from the text, and repeat adverts are removed.
+
+It is a **full pipeline, not a notebook**: scraper, validation and cleaning, a PostgreSQL database with an audit log, a daily scheduler, an API and a dashboard for **salaries, skills and locations**.
+
 ### Phase 1 — Automated Scraping Pipeline
 
 ---
@@ -107,3 +130,9 @@ SCRAPE_HOUR         = 6      # daily run at 6:00 AM
 - [ ] Phase 3 — spaCy NER skill extractor on `description`
 - [ ] Phase 4 — Salary prediction model (XGBoost)
 - [ ] Phase 5 — Streamlit dashboard + FastAPI endpoints
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://chetansaiyarlagadda.com">Chetan Sai Yarlagadda</a> · <a href="https://github.com/ChetanYarlagadda">more projects</a></sub>
+</div>
